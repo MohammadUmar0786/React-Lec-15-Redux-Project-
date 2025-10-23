@@ -1,0 +1,34 @@
+body{
+  background-color:#F5FFF5;
+  color:#2E2E2E;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.cards{
+  border: 2px solid #6DBE45;
+  width: 210px;
+  height: 260px;
+  margin-top: 5px;
+  background-color: #FFFFFF;
+
+}
+
+.cards h2{
+  font-size:28px;
+  
+}
+
+.header h2{
+  font-size: 32px;
+  
+}
+
+h1{
+  text-shadow: 1px 2px #89c66b;
+}
